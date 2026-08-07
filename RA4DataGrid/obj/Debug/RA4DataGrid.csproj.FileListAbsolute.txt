@@ -1,0 +1,11 @@
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\bin\Debug\RA4DataGrid.exe.config
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\bin\Debug\RA4DataGrid.exe
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\bin\Debug\RA4DataGrid.pdb
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.csproj.AssemblyReference.cache
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.frmPersona.resources
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.Properties.Resources.resources
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.csproj.GenerateResource.cache
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.csproj.CoreCompileInputs.cache
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.exe
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.pdb
+C:\Users\Sistemas2-10\OneDrive\Desktop\2M4S\Practica\RA4DataGrid\RA4DataGrid\obj\Debug\RA4DataGrid.exe.config
